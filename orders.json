@@ -1,0 +1,21 @@
+[
+  {
+    "id": "271C9D4F",
+    "date": "2026-12-11T19:09:38",
+    "customer": {
+      "name": "alex alex",
+      "email": "alex@mail.com",
+      "address": "test 123",
+      "city": "12345",
+      "payment": "card"
+    },
+    "total": 32.0,
+    "lang": "fr",
+    "items": [
+      {
+        "slug": "carreaux",
+        "qty": 1
+      }
+    ]
+  }
+]
