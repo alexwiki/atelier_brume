@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}{{ t('co.title') }} · Atelier Brume{% endblock %}{% block content %}
+<h1>{{ t('co.title') }}</h1><form method="post" class="two"><div><h2>{{ t('co.details') }}</h2>
+<label>{{ t('co.name') }}<input name="name" value="{{ f.name }}" required></label><label>{{ t('co.email') }}<input type="email" name="email" value="{{ f.email }}" required></label>
+<label>{{ t('co.address') }}<input name="address" value="{{ f.address }}" required></label><label>{{ t('co.city') }}<input name="city" value="{{ f.city }}" required></label>
+<h2>{{ t('co.payment') }}</h2><label class="radio"><input type="radio" name="payment" value="card" checked> {{ t('co.card') }}</label><label class="radio"><input type="radio" name="payment" value="cod"> {{ t('co.cod') }}</label></div>
+<aside class="box"><h2>{{ t('co.order') }}</h2>{% for i in items %}<p>{{ i.qty }} × {{ t('p.' ~ i.product.slug ~ '.name') }} : {{ i.line|eur }}</p>{% endfor %}<p>{{ t('cart.shipping') }} : {{ shipping|eur if shipping else t('free') }}</p><p class="total">{{ t('cart.total') }} : {{ total|eur }}</p>
+<button class="btn dark" type="submit">{{ t('btn.pay') }}</button></aside></form>{% endblock %}

@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}{{ t('nav.collection') }} · Atelier Brume{% endblock %}{% block content %}
+<h1>{{ t('cat.title') }}</h1><p class="muted">{{ t('cat.count', n=products|length) }}</p><div class="grid">{% for p in products %}{% include "_card.html" %}{% endfor %}</div>{% endblock %}

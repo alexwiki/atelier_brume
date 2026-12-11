@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div><p class="eyebrow">{{ t('hero.eyebrow') }}</p><h1>{{ t('hero.title') }}</h1><p>{{ t('hero.text') }}</p><a class="btn" href="{{ url_for('catalog') }}">{{ t('btn.collection') }}</a></div>
+<img src="{{ url_for('static', filename='img/bleu.jpg') }}" alt="{{ t('hero.alt') }}"></section>
+<h2>{{ t('home.favorites') }}</h2><div class="grid">{% for p in products %}{% include "_card.html" %}{% endfor %}</div>{% endblock %}

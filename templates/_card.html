@@ -1,0 +1,2 @@
+<article class="card"><a href="{{ url_for('product', slug=p.slug) }}"><img src="{{ url_for('static', filename='img/' + p.image) }}" alt="{{ t('p.' ~ p.slug ~ '.name') }}"></a>
+<h3>{{ t('p.' ~ p.slug ~ '.name') }}</h3><p>{{ p.price|eur }}</p><a class="btn small" href="{{ url_for('product', slug=p.slug) }}">{{ t('btn.detail') }}</a></article>

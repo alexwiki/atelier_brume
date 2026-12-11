@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}{{ t('nav.cart') }} · Atelier Brume{% endblock %}{% block content %}
+<h1>{{ t('cart.title') }}</h1>{% if not items %}<p>{{ t('cart.empty') }}</p><a class="btn" href="{{ url_for('catalog') }}">{{ t('btn.continue') }}</a>{% else %}
+<div class="two"><div>{% for i in items %}<div class="line"><img src="{{ url_for('static', filename='img/' + i.product.image) }}" alt=""><div><h3>{{ t('p.' ~ i.product.slug ~ '.name') }}</h3><p>{{ i.line|eur }}</p>
+<form method="post" action="{{ url_for('update_cart', slug=i.product.slug) }}"><input type="number" name="qty" value="{{ i.qty }}" min="0" max="20"><button class="btn small" type="submit">{{ t('btn.update') }}</button></form></div></div>{% endfor %}
+<a href="{{ url_for('catalog') }}">{{ t('btn.continue') }}</a></div>
+<aside class="box"><h2>{{ t('cart.summary') }}</h2><p>{{ t('cart.subtotal') }} : {{ subtotal|eur }}</p><p>{{ t('cart.shipping') }} : {{ shipping|eur if shipping else t('free') }}</p><p class="total">{{ t('cart.total') }} : {{ total|eur }}</p><p class="muted">{{ t('cart.free_from', free=free_from|eur) }}</p><a class="btn" href="{{ url_for('checkout') }}">{{ t('btn.checkout') }}</a></aside></div>{% endif %}{% endblock %}

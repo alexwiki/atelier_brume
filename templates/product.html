@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}{{ t('p.' ~ p.slug ~ '.name') }} · Atelier Brume{% endblock %}{% block content %}
+<section class="product"><img src="{{ url_for('static', filename='img/' + p.image) }}" alt="{{ t('p.' ~ p.slug ~ '.name') }}">
+<div><h1>{{ t('p.' ~ p.slug ~ '.name') }}</h1><p class="price">{{ p.price|eur }}</p><p>{{ t('p.' ~ p.slug ~ '.desc') }}</p>
+<p>{{ t('prod.color') }} : <strong>{{ t('p.' ~ p.slug ~ '.color') }}</strong><br>{{ t('prod.size') }} : {{ t('prod.size_v') }}<br>{{ t('prod.material') }} : {{ t('prod.material_v') }}</p>
+<form method="post" action="{{ url_for('add_to_cart', slug=p.slug) }}"><label>{{ t('prod.qty') }} <input type="number" name="qty" value="1" min="1" max="20"></label>
+<button class="btn" type="submit">{{ t('btn.add') }}</button></form></div></section>{% endblock %}

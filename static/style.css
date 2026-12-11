@@ -1,0 +1,13 @@
+:root{--ink:#29382f;--bg:#f8f5ef;--soft:#eee4d8}*{box-sizing:border-box}body{margin:0;font-family:Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:#fffdf9;border-bottom:1px solid #e4ded3;flex-wrap:wrap;gap:10px}
+.logo{font-weight:700;font-size:1.3rem;text-decoration:none;color:var(--ink)}nav a{margin-left:20px;text-decoration:none;color:var(--ink)}
+.langs{margin-left:24px;padding-left:16px;border-left:1px solid #ccc}.langs a{margin-left:10px;font-size:.85rem;opacity:.6}.langs a.active{font-weight:700;opacity:1;text-decoration:underline}
+main{max-width:1100px;margin:0 auto;padding:30px 5vw}footer{text-align:center;padding:30px;color:#777;font-size:.85rem}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;background:var(--soft);gap:20px;align-items:center;padding:20px 30px}.hero img{width:100%;border-radius:4px}.hero h1{font-size:2.6rem;margin:.2em 0}.eyebrow{font-weight:700;font-size:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;padding:11px 18px;font-weight:700;text-decoration:none;cursor:pointer;font-size:.95rem}.btn.small{padding:8px 12px;font-size:.85rem}.btn.dark{background:#000;color:#fff}
+.product,.two{display:grid;grid-template-columns:1fr 1fr;gap:34px}.product img{width:100%}.price{font-size:1.5rem;font-weight:700}
+.box{background:var(--soft);padding:22px;align-self:start}.total{font-size:1.2rem;font-weight:700}.line{display:flex;gap:16px;margin-bottom:16px}.line img{width:140px;height:95px;object-fit:cover}
+label{display:block;margin:10px 0}input{padding:9px;width:100%;border:1px solid #ccc;background:#fff}input[type=number]{width:80px}label.radio input{width:auto}.muted{color:#777}
+.flash{background:#e5f0e3;padding:10px 14px;margin-bottom:16px}
+@media(max-width:760px){.hero,.product,.two{grid-template-columns:1fr}.hero h1{font-size:2rem}nav a{margin:0 12px 0 0}.langs{margin-left:0;border:0;padding:0}}

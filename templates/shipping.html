@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block title %}{{ t('nav.shipping') }} · Atelier Brume{% endblock %}{% block content %}<h1>{{ t('ship.title') }}</h1>
+<p>{{ t('ship.cost', cost=shipping|eur, free=free_from|eur) }}</p><p>{{ t('ship.returns') }}</p>{% endblock %}
