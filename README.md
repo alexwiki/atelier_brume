@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Atelier Brume — e-shop Flask
 
 ## Εκκίνηση
@@ -19,3 +20,7 @@ python app.py
 - Αντικατάστησε τις φωτογραφίες με δικές σου (οι Unsplash+ θέλουν συνδρομή).
 - Εκδοση αποδείξεων/myDATA, νομικές σελίδες, GDPR: με τον λογιστή σου.
 - Παραγωγή: gunicorn/waitress αντί για debug server.
+=======
+# atelier_brume
+Une petite application web écrite en trois langages pour présenter des écharpes
+>>>>>>> 7dd7fce11bad5c45f534ebe22060c5b9774dd2f6
