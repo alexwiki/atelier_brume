@@ -16,7 +16,7 @@ jobs:
   env:
     APPLICATION_KEY: ${{ secrets.APPLICATION_KEY }}
 
-    steps:
+  steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
