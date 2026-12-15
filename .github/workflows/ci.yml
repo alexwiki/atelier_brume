@@ -13,10 +13,10 @@ jobs:
     name: Python validation and tests
     runs-on: ubuntu-latest
 
-  env:
-    APPLICATION_KEY: ${{ secrets.APPLICATION_KEY }}
+    env:
+      APPLICATION_KEY: ${{ secrets.APPLICATION_KEY }}
 
-  steps:
+    steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
