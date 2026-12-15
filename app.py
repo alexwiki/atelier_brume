@@ -6,8 +6,8 @@ from flask import Flask, render_template, session, redirect, url_for, request, a
 from translations import TRANSLATIONS
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("SECRET_KEY", "change-me-in-production")
-
+#app.secret_key = os.environ.get("SECRET_KEY", "change-me-in-production")
+app.secret_key = os.environ.get("APPLICATION_KEY")
 SHIPPING = 3.00
 FREE_SHIPPING_FROM = 60.00
 ORDERS_FILE = os.environ.get("ORDERS_FILE", os.path.join(os.path.dirname(__file__), "orders.json"))

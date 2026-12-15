@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    container_name: atelier-brume
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - atelier_data:/data
+    restart: unless-stopped
+
+volumes:
+  atelier_data:
